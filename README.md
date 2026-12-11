@@ -21,6 +21,10 @@ Model performance (2246A-E2)
 
 ![Model performance: 2246A-E2](docs/2246A-E2-performance.png)
 
-Example instance-counting output:
+Example instance-counting outputs:
 
-![Example instance-counting output, 2246A-E2 sample](docs/2246A-E2-example-output.jpg)
+![Example instance-counting output, 2246A-E2 sample A](docs/2246A-E2-example-output.jpg)
+
+![Example instance-counting output, 2246A-E2 sample B](docs/example.png)
+
+![Example instance-counting output, 2246A-E2 sample C](docs/graticule-based-counting-rules.png)
